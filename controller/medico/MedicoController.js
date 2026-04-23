@@ -1,0 +1,17 @@
+import { MedicoService } from "../../service/medicos/MedicoService.js"
+
+export class MedicoController {
+
+    constructor(medicoService = new MedicoService()){
+        this.medicoService = medicoService;
+    }
+
+    create = (req, res) => {
+        this.medicoService.create(req.body)
+        return res.status(201).json({ status: "success" })
+    }
+
+    findAll = async (req, res) => {
+        res.json(this.medicoService.findAll())
+    }
+}
