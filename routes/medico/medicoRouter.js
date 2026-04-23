@@ -9,11 +9,9 @@ router.route('')
     .get((req, res) => medicoController.findAll(req, res))
     .post((req, res) => medicoController.create(req, res))
 
-router.route('/{id}/disponibilidades')
-	.get((req, res) => {
-        // Lógica para obtener disponibilidades de un médico
-
-    })
+router.route('/:id/disponibilidades')
+	.get((req, res) => {})
+    .post((req, res) => medicoController.agregarDisponibilidad(req, res))
 
 
 export default router

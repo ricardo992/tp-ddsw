@@ -10,8 +10,13 @@ export class MedicoController {
         this.medicoService.create(req.body)
         return res.status(201).json({ status: "success" })
     }
-
+    
     findAll = async (req, res) => {
         res.json(this.medicoService.findAll())
+    }
+    
+    agregarDisponibilidad = (req, res) => {
+        this.medicoService.agregarDisponibilidad(req.params.id, req.body)
+        return res.status(201).json({ status: "success" })
     }
 }

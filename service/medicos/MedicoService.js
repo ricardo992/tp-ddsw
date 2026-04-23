@@ -22,4 +22,8 @@ export class MedicoService {
     findAll() {
         return this.medicosRepository.findAll();
     }
+
+    agregarDisponibilidad(medicoId, body) {
+        this.medicosRepository.agregarDisponibilidad(medicoId, body.disponibilidad)
+    }
 }
