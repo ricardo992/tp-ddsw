@@ -1,5 +1,5 @@
 import express from "express"
-import medicoRouter from "./medico/medicoRouter.js"
+import medicoRouter from "./medicoRouter.js"
 
 const router = express.Router()
 

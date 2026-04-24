@@ -1,5 +1,5 @@
-import { Medico } from "../../domain/Medico.js";
-import { MedicosRepository } from "../../repository/medicosRepository/MedicosRepository.js";
+import { Medico } from "../domain/Medico.js";
+import { MedicosRepository } from "../repository/MedicosRepository.js";
 
 export class MedicoService {
     constructor(medicosRepository = new MedicosRepository) {
