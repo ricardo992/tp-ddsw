@@ -7,8 +7,8 @@ export class MedicoController {
     }
 
     create = (req, res) => {
-        this.medicoService.create(req.body)
-        return res.status(201).json({ status: "success" })
+        var medico = this.medicoService.create(req.body)
+        return res.status(201).json({ status: "success", data: medico})
     }
     
     findAll = async (req, res) => {

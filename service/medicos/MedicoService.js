@@ -1,4 +1,3 @@
-import { v4 as uuidv4 } from "uuid"
 import { Medico } from "../../domain/Medico.js";
 import { MedicosRepository } from "../../repository/medicosRepository/MedicosRepository.js";
 
@@ -10,13 +9,13 @@ export class MedicoService {
     create(medicoReq) {
         //TODO validaciones
         const medico = new Medico(
-            uuidv4(),
+            Date.now(),
             medicoReq.usuario,
             medicoReq.matricula,
             medicoReq.nombre
         )
 
-        this.medicosRepository.create(medico)
+        return this.medicosRepository.create(medico)
     }
 
     findAll() {

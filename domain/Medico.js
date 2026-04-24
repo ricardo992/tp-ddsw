@@ -27,11 +27,4 @@ export class Medico {
         this.disponibilidades = this.disponibilidades.filter(d => d !== disponibilidad)
     }
 
-    modificarDisponibilidad(disponibilidadVieja, disponibilidadNueva) {
-        const index = this.disponibilidades.findIndex(d => d === disponibilidadVieja)
-        if (index !== -1) {
-            this.disponibilidades[index] = disponibilidadNueva
-        }
-    }
-
 }
